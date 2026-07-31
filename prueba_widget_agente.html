@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prueba del Web Widget - Agente</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f5f7fb;
+      color: #1f2937;
+    }
+    main {
+      max-width: 760px;
+      margin: 60px auto;
+      padding: 32px;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.08);
+    }
+    h1 { margin-top: 0; }
+    .test {
+      background: #eef4ff;
+      border-left: 4px solid #2563eb;
+      padding: 16px;
+      margin-top: 20px;
+      border-radius: 8px;
+    }
+    code {
+      background: #e5e7eb;
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Prueba del canal Web incrustado</h1>
+    <p>
+      Si la configuración es correcta, aparecerá el botón flotante del agente
+      en la esquina inferior de esta página.
+    </p>
+
+    <div class="test">
+      <strong>Pruebas sugeridas:</strong>
+      <p>1. Abrir el botón flotante.</p>
+      <p>2. Verificar el mensaje de saludo.</p>
+      <p>3. Enviar una pregunta simple.</p>
+      <p>4. Actualizar la página y comprobar el comportamiento de la sesión.</p>
+    </div>
+  </main>
+
+  <!-- Web Widget del agente: pegar una sola vez antes de </body> -->
+  <script src="https://do-client-analytic.web.app/itc_hubai_embed.js?key=37db3139-b662-4e6d-a9f8-bf5fba19da00" async></script>
+</body>
+</html>
